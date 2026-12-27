@@ -1,0 +1,968 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d2089b90-0377-4ad8-a84b-d3eb68319760")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 92.71 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f54a275-a4b8-4736-af41-7f4a3e221118")
+	)
+	(junction
+		(at 127 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65279f45-bacd-4481-af09-4f29510c7607")
+	)
+	(junction
+		(at 127 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed43bbe3-38ed-44b1-ba19-36187e48e4b6")
+	)
+	(wire
+		(pts
+			(xy 132.08 64.77) (xy 132.08 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "005eef81-119f-4d55-aee2-47bbbb6a604a")
+	)
+	(wire
+		(pts
+			(xy 165.1 82.55) (xy 176.53 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f6473e-1219-477f-8b96-e1b3bb46ec37")
+	)
+	(wire
+		(pts
+			(xy 115.57 76.2) (xy 127 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01fdcd58-56c1-4812-be4f-26711cb52253")
+	)
+	(wire
+		(pts
+			(xy 92.71 72.39) (xy 92.71 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08d880d6-238e-4970-982e-8e615ed5c1e4")
+	)
+	(wire
+		(pts
+			(xy 170.18 78.74) (xy 170.18 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dcff35c-e956-4c35-a2f3-da153f973b68")
+	)
+	(wire
+		(pts
+			(xy 115.57 99.06) (xy 135.89 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26734df2-d339-4771-b70d-ebe3e28979e1")
+	)
+	(wire
+		(pts
+			(xy 92.71 64.77) (xy 132.08 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "350cc925-88b3-41e2-8a24-35ddc0b7eb30")
+	)
+	(wire
+		(pts
+			(xy 127 76.2) (xy 127 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bec48e6-6659-4e46-93b6-c0104fb76113")
+	)
+	(wire
+		(pts
+			(xy 87.63 72.39) (xy 92.71 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ef91d0-81fb-48bf-99fd-1f8c204ecc0e")
+	)
+	(wire
+		(pts
+			(xy 124.46 78.74) (xy 124.46 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b67399f-1fc5-4419-b24a-c56641d5b26b")
+	)
+	(wire
+		(pts
+			(xy 170.18 76.2) (xy 127 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d322510-a110-4cca-a4d3-386b54c89c19")
+	)
+	(wire
+		(pts
+			(xy 165.1 85.09) (xy 176.53 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "605ce7b4-bd7c-4a2e-b0d3-e21fccee501f")
+	)
+	(wire
+		(pts
+			(xy 121.92 90.17) (xy 135.89 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "621f37f8-0b0d-4da6-8aa8-1dd74b667e20")
+	)
+	(wire
+		(pts
+			(xy 115.57 104.14) (xy 135.89 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66362bc7-f52d-423f-ade9-3bdb36779810")
+	)
+	(wire
+		(pts
+			(xy 115.57 93.98) (xy 127 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e7c3dd0-85db-4b82-a35f-3d5e870f3e76")
+	)
+	(wire
+		(pts
+			(xy 115.57 101.6) (xy 135.89 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "732154e6-2a6e-402e-9d48-02da64aaa7df")
+	)
+	(wire
+		(pts
+			(xy 115.57 78.74) (xy 124.46 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a1a8acc-20b5-4141-8b37-c2420ad03663")
+	)
+	(wire
+		(pts
+			(xy 121.92 81.28) (xy 121.92 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d35220f-8e7c-4da3-93c7-5650c12866e6")
+	)
+	(wire
+		(pts
+			(xy 115.57 96.52) (xy 135.89 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f2576bf-c1a7-4ba1-a80a-d5b082ef8239")
+	)
+	(wire
+		(pts
+			(xy 132.08 82.55) (xy 135.89 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9117dbe8-666a-4887-a80a-8b0ecfd39ed4")
+	)
+	(wire
+		(pts
+			(xy 115.57 81.28) (xy 121.92 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "955c7adc-6f1d-427f-a44e-c91ef38be6be")
+	)
+	(wire
+		(pts
+			(xy 115.57 109.22) (xy 135.89 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9be9e264-b3cf-4d43-a788-77497add17f5")
+	)
+	(wire
+		(pts
+			(xy 165.1 104.14) (xy 176.53 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a79b6a14-8344-4edd-9d31-4c1d6f05ea05")
+	)
+	(wire
+		(pts
+			(xy 165.1 101.6) (xy 176.53 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3fe1caa-f70b-41c8-96e2-65d9357ff025")
+	)
+	(wire
+		(pts
+			(xy 165.1 87.63) (xy 176.53 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b54c9c1a-c8f0-41e4-91c2-210683af91a7")
+	)
+	(wire
+		(pts
+			(xy 127 85.09) (xy 135.89 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6ca0a5e-c1f4-4b31-a4b4-f3553998436b")
+	)
+	(wire
+		(pts
+			(xy 115.57 106.68) (xy 135.89 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2996803-63dc-47e1-8143-3695e52461eb")
+	)
+	(wire
+		(pts
+			(xy 124.46 87.63) (xy 135.89 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6e47bd5-1df5-40c3-8ade-2858173e071c")
+	)
+	(wire
+		(pts
+			(xy 92.71 72.39) (xy 99.06 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7827fe7-61f6-4db4-a854-2b4b73969452")
+	)
+	(wire
+		(pts
+			(xy 165.1 99.06) (xy 176.53 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eabb6359-cfdd-41dd-8b82-09d6cb1122d3")
+	)
+	(wire
+		(pts
+			(xy 176.53 78.74) (xy 170.18 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa5e8881-7b46-4956-b53e-9f0cf7605f4a")
+	)
+	(sheet
+		(at 99.06 69.85)
+		(size 16.51 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "120c213c-fa7f-483a-a9b1-5f4ece843cac")
+		(property "Sheetname" "Power"
+			(at 99.06 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 99.06 84.4046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" output
+			(at 115.57 76.2 0)
+			(uuid "50d6d904-69f4-49e5-91df-63a2616101e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBAT_IN" input
+			(at 99.06 72.39 180)
+			(uuid "866f0d10-85ad-4bfd-8442-9eeeae1d5f31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POWER_GOOD" input
+			(at 115.57 78.74 0)
+			(uuid "a8b3bffd-f6d3-4633-ba2a-ff2cbb2fd77f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{SLEEP}" input
+			(at 115.57 81.28 0)
+			(uuid "3094d149-bf3d-40aa-9771-a8987ec5d379")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 69.85)
+		(size 12.7 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2ffb5a77-712e-4e78-b23a-4bf5b78f4cf6")
+		(property "Sheetname" "Power_in"
+			(at 74.93 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_in.kicad_sch"
+			(at 74.93 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" output
+			(at 87.63 72.39 0)
+			(uuid "7aa65e70-866d-4633-90ea-8e805531040d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 99.06 91.44)
+		(size 16.51 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "33c12eee-72fe-4530-a079-d7f9af4200e4")
+		(property "Sheetname" "Sensor"
+			(at 99.06 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensor.kicad_sch"
+			(at 99.06 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3.3V" input
+			(at 115.57 93.98 0)
+			(uuid "d32b732e-0b63-4cb0-93f0-2e7abecc7d80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CS" input
+			(at 115.57 101.6 0)
+			(uuid "4a0c1f8f-b19c-4a86-93f0-e22a34d0d947")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDI" input
+			(at 115.57 109.22 0)
+			(uuid "8aba4da9-1bbb-436f-aff8-00b3bdb5a825")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPC" input
+			(at 115.57 106.68 0)
+			(uuid "f8cd9a60-3779-4fe9-97ce-64c7cbf82cd3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "INT1" output
+			(at 115.57 96.52 0)
+			(uuid "93a960c0-f824-4798-a260-4242e4deb761")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "INT2" output
+			(at 115.57 99.06 0)
+			(uuid "177a5b55-7940-4e96-9575-2174a7450049")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDO" output
+			(at 115.57 104.14 0)
+			(uuid "f28ae71d-11c7-4fb1-8020-9c8e93ed1131")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 176.53 96.52)
+		(size 16.51 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4598924a-4000-40df-b3a9-9a18f2692e1a")
+		(property "Sheetname" "USB"
+			(at 176.53 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 176.53 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_D+" bidirectional
+			(at 176.53 99.06 180)
+			(uuid "4c2453c7-d46f-45c8-a527-6a5d23de3f8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_D-" bidirectional
+			(at 176.53 101.6 180)
+			(uuid "cfafb4d2-b5b7-4378-ba7b-eaf920c362a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBUS_SENSING" output
+			(at 176.53 104.14 180)
+			(uuid "dcb4e015-d8cb-43c7-ae38-866b6a623e7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 176.53 76.2)
+		(size 16.51 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b7f6716e-d8e9-4798-9ac7-81589ea38764")
+		(property "Sheetname" "RS-485"
+			(at 176.53 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rs485.kicad_sch"
+			(at 176.53 90.7546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 176.53 78.74 180)
+			(uuid "08987971-fcdc-4119-9370-749d3bd230d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_IN" input
+			(at 176.53 85.09 180)
+			(uuid "2da6e951-8c17-4041-8cba-e4421c889983")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Viso" input
+			(at 176.53 87.63 180)
+			(uuid "12982e63-462b-4ebf-b118-e4b82ab53e02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_OUT" output
+			(at 176.53 82.55 180)
+			(uuid "5770c7f9-f63a-44c5-a563-cf7255872848")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 80.01)
+		(size 29.21 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "db33053b-f149-48b8-9e4a-a3d050ec2bd5")
+		(property "Sheetname" "MCU"
+			(at 135.89 79.2984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 135.89 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 135.89 85.09 180)
+			(uuid "e6ae143a-45db-4df7-9db2-168e247ad130")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INT1" input
+			(at 135.89 96.52 180)
+			(uuid "01da3eca-68d8-44fc-9074-7f6f6cffb5d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INT2" input
+			(at 135.89 99.06 180)
+			(uuid "6e29cc94-b29c-4d80-ac15-555911248647")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_CS" input
+			(at 135.89 101.6 180)
+			(uuid "d155e965-6103-4bca-a319-eaed9804d454")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_MISO" input
+			(at 135.89 104.14 180)
+			(uuid "b969a93c-b67a-4f64-ac69-f31b71775f4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_D+" bidirectional
+			(at 165.1 99.06 0)
+			(uuid "9a5b236c-e44f-4af6-99c4-cec0cfbc7ead")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_D-" bidirectional
+			(at 165.1 101.6 0)
+			(uuid "93e24ff6-5b5d-4a21-866c-8452c7ccb826")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_SENSING" input
+			(at 165.1 104.14 0)
+			(uuid "e1a1d189-a78e-4267-a8e2-6f2077a89582")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_MOSI" output
+			(at 135.89 109.22 180)
+			(uuid "05e1f21c-c19d-4288-b87f-22e1b43af1b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_SCK" output
+			(at 135.89 106.68 180)
+			(uuid "0b197c59-ceae-40fe-b1eb-e006ba9cf6a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_RX" input
+			(at 165.1 82.55 0)
+			(uuid "a64ebc22-01e0-4f78-bead-890370b25d8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" output
+			(at 165.1 85.09 0)
+			(uuid "5bce5dc9-2097-4815-a082-764c70263965")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POWER_GOOD" input
+			(at 135.89 87.63 180)
+			(uuid "d0fc9f3c-da47-469c-8c26-5e686621318b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLEEP" input
+			(at 135.89 90.17 180)
+			(uuid "d6368c50-e863-4b05-bcbb-f05d2cfe733c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_Viso" output
+			(at 165.1 87.63 0)
+			(uuid "b872b2f4-d6a2-45fa-9f8d-8a6cc58eaaae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V" input
+			(at 135.89 82.55 180)
+			(uuid "4a1f02c7-2890-4697-870b-9dee4f2336f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
