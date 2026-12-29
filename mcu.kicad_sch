@@ -680,6 +680,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -2438,8 +2604,26 @@
 		(uuid "7c063558-bb35-43bc-bbb7-61665c3f155d")
 	)
 	(no_connect
+		(at 148.59 92.71)
+		(uuid "879b7763-6880-4c40-9479-269e71641d19")
+	)
+	(no_connect
+		(at 148.59 110.49)
+		(uuid "92d17229-4a16-4a43-bb10-3119b20fa154")
+	)
+	(no_connect
 		(at 118.11 95.25)
 		(uuid "9ad05dbd-f108-45e1-af0e-c44cffdbb0f1")
+	)
+	(wire
+		(pts
+			(xy 175.26 72.39) (xy 209.55 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0047522a-8f86-48c0-8fe3-037671a785b6")
 	)
 	(wire
 		(pts
@@ -2813,16 +2997,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 110.49) (xy 148.59 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c73f0bf-a55d-4578-94c9-56f5ca78045d")
-	)
-	(wire
-		(pts
 			(xy 148.59 100.33) (xy 151.13 100.33)
 		)
 		(stroke
@@ -2983,7 +3157,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 41.91) (xy 41.91 41.91)
+			(xy 39.37 41.91) (xy 175.26 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3000,16 +3174,6 @@
 			(type default)
 		)
 		(uuid "993fe630-a5ff-4938-bee7-52066b5269fe")
-	)
-	(wire
-		(pts
-			(xy 151.13 92.71) (xy 148.59 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9edf1df9-4e65-4972-9162-11c456052f67")
 	)
 	(wire
 		(pts
@@ -3073,6 +3237,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 72.39) (xy 229.87 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a55e3f9a-e728-45c5-953b-5ff3e58a8b23")
+	)
+	(wire
+		(pts
 			(xy 200.66 39.37) (xy 212.09 39.37)
 		)
 		(stroke
@@ -3100,6 +3274,16 @@
 			(type default)
 		)
 		(uuid "adbc9544-ffa9-4247-9446-a47c7b57bb06")
+	)
+	(wire
+		(pts
+			(xy 175.26 72.39) (xy 175.26 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae8cb925-c251-4d8b-baea-1cb68113e8fd")
 	)
 	(wire
 		(pts
@@ -3170,26 +3354,6 @@
 			(type default)
 		)
 		(uuid "c77b495d-92a0-425d-b02f-588be99f292a")
-	)
-	(wire
-		(pts
-			(xy 227.33 76.2) (xy 229.87 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7ecbf0e-6cf1-4196-b80b-a3c71170ed03")
-	)
-	(wire
-		(pts
-			(xy 227.33 78.74) (xy 229.87 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca030623-86e3-4a4f-b97d-53b6bbd2bb02")
 	)
 	(wire
 		(pts
@@ -3333,16 +3497,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 72.39) (xy 229.87 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd1cd53a-1a2f-4c46-b916-27603401219a")
-	)
-	(wire
-		(pts
 			(xy 115.57 105.41) (xy 118.11 105.41)
 		)
 		(stroke
@@ -3390,16 +3544,6 @@
 			(justify left bottom)
 		)
 		(uuid "0c6cc3e0-ff4b-48dc-a234-4766ca02e405")
-	)
-	(label "+5V"
-		(at 227.33 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "17b5f2c2-2c62-46bc-a543-270207b6fe7d")
 	)
 	(label "SPI1_MISO"
 		(at 227.33 92.71 180)
@@ -3531,16 +3675,6 @@
 		)
 		(uuid "705ba0b6-f49b-4304-ad81-4e0ce52fae3a")
 	)
-	(label "+5V"
-		(at 41.91 41.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "744712a5-f83b-4d79-93f2-941d1df0409e")
-	)
 	(label "USB_D-"
 		(at 227.33 82.55 180)
 		(effects
@@ -3561,16 +3695,6 @@
 		)
 		(uuid "773b6d08-ee0c-4833-b6ca-5bc0a3494194")
 	)
-	(label "POWER_GOOD"
-		(at 151.13 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "776cd987-d443-4bb1-a081-1054357ddecb")
-	)
 	(label "SWCLK"
 		(at 151.13 107.95 0)
 		(effects
@@ -3580,16 +3704,6 @@
 			(justify left bottom)
 		)
 		(uuid "7851758b-38f5-4a09-a0ef-9a38f1e622e6")
-	)
-	(label "POWER_GOOD"
-		(at 227.33 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "80157e1a-1ea2-4a35-9cc1-1ced8ab466ec")
 	)
 	(label "USART2_RX"
 		(at 151.13 80.01 0)
@@ -3630,16 +3744,6 @@
 			(justify right bottom)
 		)
 		(uuid "90af3d22-820a-450e-883e-09a43ee0e3c5")
-	)
-	(label "SLEEP"
-		(at 151.13 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "932f2059-89ad-4260-a2ad-d133fa04f9cb")
 	)
 	(label "SPI1_CS"
 		(at 151.13 82.55 0)
@@ -3710,16 +3814,6 @@
 			(justify right bottom)
 		)
 		(uuid "c1a2b24f-25c6-4ca9-b6d0-e0d806c0e8e2")
-	)
-	(label "SLEEP"
-		(at 227.33 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c29d111d-cea8-481f-8b3a-f74e40b60aae")
 	)
 	(label "USB_D-"
 		(at 151.13 100.33 0)
@@ -3817,17 +3911,6 @@
 		)
 		(uuid "466a46a5-3b2a-4c29-93e7-0ee5771705ae")
 	)
-	(hierarchical_label "SLEEP"
-		(shape input)
-		(at 229.87 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6309f445-a3ee-434a-8512-5e1c3e90ebfa")
-	)
 	(hierarchical_label "SPI1_CS"
 		(shape input)
 		(at 229.87 97.79 0)
@@ -3906,7 +3989,7 @@
 		(uuid "ab2816a7-018f-4e4d-a347-5aa1c3fe30e5")
 	)
 	(hierarchical_label "+5V"
-		(shape input)
+		(shape output)
 		(at 229.87 72.39 0)
 		(effects
 			(font
@@ -3916,16 +3999,85 @@
 		)
 		(uuid "ce57bb48-b7d4-4292-8ce6-d483ee634647")
 	)
-	(hierarchical_label "POWER_GOOD"
-		(shape input)
-		(at 229.87 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 213.36 72.39 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01493e70-5c98-4b1f-8fbd-5685bfcdc914")
+		(property "Reference" "D3"
+			(at 213.6775 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left)
 		)
-		(uuid "ff7851a7-5ef3-4915-ab5e-85f453a62c28")
+		(property "Value" "BAT46WJ"
+			(at 213.6775 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323F"
+			(at 213.36 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT46WJ.pdf"
+			(at 213.36 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 213.36 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "034d57e2-d9d8-417a-aa53-1bb9ef331e9e")
+		)
+		(pin "2"
+			(uuid "4a62adaa-37e6-4769-b228-24d7e6c5bb0b")
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+3.3V")
@@ -3938,7 +4090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0580ba65-5f0c-41b7-8ecf-1d264b4e4c9a")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR028"
 			(at 223.52 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4005,7 +4157,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR032")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -4022,7 +4174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28e5aec1-3424-4ec9-a938-47edf6308101")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR023"
 			(at 114.3 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4089,7 +4241,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR024")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -4107,7 +4259,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2b0f0859-71dd-4b2c-b5ac-d6e8b692fe7f")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR022"
 			(at 109.22 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4173,7 +4325,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR023")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -4191,7 +4343,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c2ea04b-268b-4acd-94de-c47309bd56e9")
-		(property "Reference" "R8"
+		(property "Reference" "R7"
 			(at 116.84 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4283,7 +4435,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "R8")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -4301,7 +4453,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ef5584c-288d-4620-b7e5-44f2342f22a0")
-		(property "Reference" "R7"
+		(property "Reference" "R6"
 			(at 111.76 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4393,7 +4545,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "R7")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -4496,7 +4648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53c7fbc5-a7b8-468a-86d7-f1883a4fdc9b")
-		(property "Reference" "R10"
+		(property "Reference" "R9"
 			(at 176.53 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4588,7 +4740,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "R10")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -4605,7 +4757,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e3ac054-ea33-4fd4-804f-07ee3e5d8eb0")
-		(property "Reference" "R6"
+		(property "Reference" "R5"
 			(at 81.026 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4697,7 +4849,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "R6")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -4715,7 +4867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62c2655d-e0f8-4e3e-b510-d5234893bfa9")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR018"
 			(at 57.15 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4781,7 +4933,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR019")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -4799,7 +4951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62f74224-aa2b-4d65-adea-2b52d3fe8ee4")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 60.96 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -4865,7 +5017,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -4883,7 +5035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "644e381c-8b14-4c4b-8233-c8d41a064ddd")
-		(property "Reference" "C10"
+		(property "Reference" "C11"
 			(at 209.296 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4973,7 +5125,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "C10")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -4991,7 +5143,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6fc116ac-f742-495d-babd-c958c33933e4")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR029"
 			(at 223.52 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5057,7 +5209,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR033")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -5075,7 +5227,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77eca7bc-f058-4272-bb38-eb188573316b")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR016"
 			(at 52.07 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -5141,7 +5293,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR017")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -5159,7 +5311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78a8bdc8-380c-4aa1-845e-36b0d29e38bb")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR027"
 			(at 181.61 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5226,7 +5378,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR030")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -5245,7 +5397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "797ee807-0243-46c2-9f66-0315baa4aec3")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 91.44 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5311,7 +5463,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -5329,7 +5481,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c306bce-b379-42cf-b014-e29f86739ded")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR024"
 			(at 133.35 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5395,7 +5547,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR025")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -5412,7 +5564,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e0bc620-2126-4d4c-9400-2e44152a5e73")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR030"
 			(at 223.52 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5479,7 +5631,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR034")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5611,7 +5763,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85cdad09-cac4-457e-a376-558fc80772dc")
-		(property "Reference" "C7"
+		(property "Reference" "C9"
 			(at 104.14 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5701,7 +5853,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "C7")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5718,7 +5870,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "954e3f02-d8eb-4a96-a9ec-d82afda7a8f9")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR020"
 			(at 87.63 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -5785,7 +5937,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR021")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -6025,7 +6177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a98ad86d-4899-4341-8279-1767901dc77c")
-		(property "Reference" "D1"
+		(property "Reference" "D2"
 			(at 113.03 128.5874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6128,7 +6280,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "D1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -6231,7 +6383,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b84578c3-bc2a-4920-bd3f-92e643c5275d")
-		(property "Reference" "C11"
+		(property "Reference" "C12"
 			(at 220.726 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6321,7 +6473,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "C11")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -6339,7 +6491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "baa28c7a-19a5-4647-9cfb-314a35a1bc50")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 197.866 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6429,7 +6581,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "C9")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -6532,7 +6684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d06ccac1-4ad1-43e9-b982-7d4682c794f2")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR019"
 			(at 69.85 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -6598,7 +6750,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR020")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -6616,7 +6768,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d232f345-5840-4cc3-9aef-0ca7045318e8")
-		(property "Reference" "R9"
+		(property "Reference" "R8"
 			(at 166.37 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6708,7 +6860,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "R9")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -6906,7 +7058,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e34b49c6-ce9d-49fb-b097-51934e48f623")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR026"
 			(at 165.1 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -6972,7 +7124,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR027")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -6989,7 +7141,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e85b533a-5691-4874-a52b-01d8043c874e")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR025"
 			(at 135.89 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7056,7 +7208,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR026")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7074,7 +7226,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8940905-6f4d-4c7a-894a-88e40a1f54da")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR015"
 			(at 52.07 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7140,7 +7292,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/db33053b-f149-48b8-9e4a-a3d050ec2bd5"
-					(reference "#PWR016")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)

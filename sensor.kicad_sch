@@ -554,145 +554,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GNDD"
 			(power global)
 			(pin_numbers
@@ -895,16 +756,6 @@
 			(type default)
 		)
 		(uuid "286e5cec-117a-45c7-b003-72a6ad800d55")
-	)
-	(wire
-		(pts
-			(xy 190.5 81.28) (xy 190.5 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56937bbe-32b9-407d-9f95-2f3d8efb0cad")
 	)
 	(wire
 		(pts
@@ -1145,7 +996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c65b84f-d797-4363-81e2-616e96c49a95")
-		(property "Reference" "C4"
+		(property "Reference" "C6"
 			(at 199.136 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1235,91 +1086,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/33c12eee-72fe-4530-a079-d7f9af4200e4"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 190.5 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6279fc18-684f-4509-b11b-b2568390d562")
-		(property "Reference" "#PWR06"
-			(at 190.5 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 187.452 75.946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 190.5 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "88023b45-1f10-4b31-ae23-eb4acc007c81")
-		)
-		(instances
-			(project "DPLS_DP_Vibron"
-				(path "/26eb2616-47c8-46b9-b442-071183597e8d/91bd14d5-7bf5-49e9-b40c-eafe3fa6440a"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-			(project "VibroSensor_RS485"
-				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/33c12eee-72fe-4530-a079-d7f9af4200e4"
-					(reference "#PWR06")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -1337,7 +1104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "798b6803-3892-4b08-8fb3-aeb71c0e5982")
-		(property "Reference" "C3"
+		(property "Reference" "C5"
 			(at 187.706 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1427,7 +1194,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/33c12eee-72fe-4530-a079-d7f9af4200e4"
-					(reference "C3")
+					(reference "C5")
 					(unit 1)
 				)
 			)

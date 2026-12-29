@@ -759,6 +759,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1611,6 +1777,26 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 45.72) (xy 144.78 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "480f5129-3470-4a28-b4c8-c2f6172fbaf2")
+	)
+	(wire
+		(pts
+			(xy 144.78 45.72) (xy 144.78 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bc90a42-da1d-47a3-a3f4-b2b5755ee694")
+	)
+	(wire
+		(pts
 			(xy 222.25 133.35) (xy 222.25 135.89)
 		)
 		(stroke
@@ -1668,6 +1854,16 @@
 			(type default)
 		)
 		(uuid "8385ae43-7c22-4271-ac72-4d42c6db10ee")
+	)
+	(wire
+		(pts
+			(xy 100.33 45.72) (xy 120.65 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86e1f9bf-b1c6-488e-85ea-cf1d238a15b0")
 	)
 	(wire
 		(pts
@@ -1900,6 +2096,17 @@
 		)
 		(uuid "39f67a5c-21e5-4979-91c2-4dc7dc64209a")
 	)
+	(hierarchical_label "+5V"
+		(shape output)
+		(at 100.33 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6d7bb5e2-c05d-43ff-bf2e-b73e792b4e8d")
+	)
 	(hierarchical_label "VBUS_SENSING"
 		(shape output)
 		(at 100.33 60.96 180)
@@ -1933,7 +2140,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11890592-67f6-43d2-a0a7-d959e7d0d024")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 126.238 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2023,7 +2230,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
-					(reference "R2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -2208,7 +2415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "371859d2-821b-47af-9399-dc6f68f3591c")
-		(property "Reference" "R3"
+		(property "Reference" "R2"
 			(at 132.588 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2300,7 +2507,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
-					(reference "R3")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -2569,7 +2776,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99383022-4670-4ae3-a131-1e54aa9280f4")
-		(property "Reference" "R4"
+		(property "Reference" "R3"
 			(at 168.148 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2661,7 +2868,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
-					(reference "R4")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -2847,7 +3054,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6e1c42c-b019-4ee9-a7a8-0421e98d9b86")
-		(property "Reference" "C5"
+		(property "Reference" "C7"
 			(at 107.696 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2937,7 +3144,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
-					(reference "C5")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -2954,7 +3161,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccc7be6a-b1ae-4c6f-a11e-bf939177f51a")
-		(property "Reference" "R5"
+		(property "Reference" "R4"
 			(at 168.148 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3046,7 +3253,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
-					(reference "R5")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -3064,7 +3271,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dede92a7-104b-4852-9fa3-e78b0c98eee9")
-		(property "Reference" "C6"
+		(property "Reference" "C8"
 			(at 177.546 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3154,7 +3361,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
-					(reference "C6")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -3280,6 +3487,86 @@
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 124.46 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea26dcfe-931f-4f02-ab17-3a91237509be")
+		(property "Reference" "D1"
+			(at 124.1425 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT46WJ"
+			(at 124.1425 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323F"
+			(at 124.46 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT46WJ.pdf"
+			(at 124.46 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 124.46 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5588fa2-7899-42fb-a21f-f8c8387d7fd0")
+		)
+		(pin "2"
+			(uuid "c26c8232-1497-409b-b745-ba4e6067a43a")
+		)
+		(instances
+			(project "VibroSensor_RS485"
+				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/4598924a-4000-40df-b3a9-9a18f2692e1a"
+					(reference "D1")
 					(unit 1)
 				)
 			)

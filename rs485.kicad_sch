@@ -1979,7 +1979,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "110e6eb9-1ac2-446f-9059-d20a749f5d41")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR032"
 			(at 121.92 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2045,7 +2045,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/b7f6716e-d8e9-4798-9ac7-81589ea38764"
-					(reference "#PWR036")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -2063,7 +2063,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "154cc4ea-1e09-43ed-8b70-d1b3a051afdf")
-		(property "Reference" "D2"
+		(property "Reference" "D4"
 			(at 172.72 96.5201 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2158,7 +2158,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/b7f6716e-d8e9-4798-9ac7-81589ea38764"
-					(reference "D2")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -2263,7 +2263,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3db187fe-4188-4fac-bc36-85a3cb59da71")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR033"
 			(at 181.61 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2329,7 +2329,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/b7f6716e-d8e9-4798-9ac7-81589ea38764"
-					(reference "#PWR037")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -2346,7 +2346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f6176a8-e63e-438f-8803-ddbbc1adb9c6")
-		(property "Reference" "C12"
+		(property "Reference" "C13"
 			(at 93.726 75.438 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2436,7 +2436,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/b7f6716e-d8e9-4798-9ac7-81589ea38764"
-					(reference "C12")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -2454,7 +2454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "650650b1-4d6c-459a-8be3-5d7156d494dd")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR031"
 			(at 96.52 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2520,7 +2520,7 @@
 			)
 			(project "VibroSensor_RS485"
 				(path "/d2089b90-0377-4ad8-a84b-d3eb68319760/b7f6716e-d8e9-4798-9ac7-81589ea38764"
-					(reference "#PWR035")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
